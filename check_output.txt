@@ -1,0 +1,8 @@
+Exact scalar margins passed
+Exact occupancy cases 935
+Exact telescoping passed
+a=1/128, transfer pairs 33711, smallest computed residual 0.00e+00
+a=1/151, transfer pairs 33711, smallest computed residual -2.00e-64
+a=1/512, transfer pairs 33711, smallest computed residual 0.00e+00
+a=1/1024, transfer pairs 33711, smallest computed residual -2.00e-64
+a=1/1000000, transfer pairs 33711, smallest computed residual 0.00e+00
